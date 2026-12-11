@@ -35,9 +35,11 @@ export function HomeScreen() {
     <section className="original-home" aria-labelledby="hero-title">
       <h1 id="hero-title" className="sr-only">먹기 전에 잠깐.</h1>
       <div className="original-home-visual">
-        <OriginalArt part="homeTitle" label="약MI." className="home-service-logo" />
-        <p className="home-tagline">약에 대한 TMI.</p>
-        <OriginalArt part="slogan" label="먹기 전에 잠깐." className="home-slogan" />
+        <div className="home-brand-block">
+          <OriginalArt part="homeTitle" label="약MI." className="home-service-logo" />
+          <p className="home-tagline">약에 대한 TMI.</p>
+          <OriginalArt part="slogan" label="먹기 전에 잠깐." className="home-slogan" />
+        </div>
         <div className="home-potion-stage">
           <span className="home-star star-left" aria-hidden="true">✦</span>
           <span className="home-star star-right" aria-hidden="true">✦</span>
