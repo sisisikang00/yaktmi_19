@@ -64,4 +64,21 @@
   .site-footer .site-footer-notes p {
     font-size: 13px;
   }
+
+  /* Desktop home: one centered column (art, then search and buttons) so it reads as a single scene. */
+  .original-home {
+    grid-template-columns: minmax(0, 460px) !important;
+    justify-content: center;
+    align-items: start;
+    column-gap: 0 !important;
+    row-gap: 18px;
+    padding-bottom: 28px;
+  }
+
+  .original-home .original-home-controls {
+    width: 100% !important;
+    max-width: 460px;
+    margin: 0 auto !important;
+    align-self: start !important;
+  }
 }
