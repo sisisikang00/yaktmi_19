@@ -1,7 +1,6 @@
-/* Heartbeat for the home hero potion and the sleeping potion on the saved page. */
+/* Heartbeat for every potion character: it swells and shrinks in place, no up/down float. */
 @media (prefers-reduced-motion: no-preference) {
-  .home-potion-stage .potion-character .potion-motion,
-  .archive-sleep-scene .potion-character .potion-motion {
+  .potion-character .potion-motion {
     transform-origin: 50% 85%;
     animation: potion-heartbeat 1.3s ease-in-out infinite;
   }
@@ -9,9 +8,9 @@
 
 @keyframes potion-heartbeat {
   0%, 100% { transform: scale(1); }
-  14% { transform: scale(1.07); }
+  14% { transform: scale(1.06); }
   28% { transform: scale(1); }
-  42% { transform: scale(1.07); }
+  42% { transform: scale(1.06); }
   70% { transform: scale(1); }
 }
 
