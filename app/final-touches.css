@@ -1,0 +1,212 @@
+/* Heartbeat: only the header potion on each page and the sleeping potion on the saved page. */
+@media (prefers-reduced-motion: no-preference) {
+  .scene-heading-row .potion-character .potion-motion,
+  .archive-sleep-scene .potion-character .potion-motion {
+    transform-origin: 50% 85%;
+    animation: potion-heartbeat 5s ease-in-out infinite;
+  }
+
+  /* Home hero potion: no heartbeat, a slow wander around its spot. */
+  .home-potion-stage .potion-character .potion-motion {
+    animation: potion-wander 10s ease-in-out infinite;
+  }
+}
+
+@keyframes potion-heartbeat {
+  0%, 100% { transform: scale(1); }
+  10% { transform: scale(1.035); }
+  22% { transform: scale(1); }
+  32% { transform: scale(1.035); }
+  50% { transform: scale(1); }
+}
+
+@keyframes potion-wander {
+  0%, 100% { transform: translate(-6px, 2px); }
+  25% { transform: translate(4px, -3px); }
+  50% { transform: translate(9px, 1px); }
+  75% { transform: translate(-2px, -4px); }
+}
+
+/* Icons cut from the sprite sheet: size by the crop's own ratio so no neighbouring pixels show above or below. */
+.pixel-icon {
+  height: auto !important;
+}
+
+/* Footer notes: disclaimer, data source, storage note and contact. Always left-aligned. */
+.site-footer .site-footer-notes {
+  flex: 0 0 100%;
+  display: grid;
+  justify-items: start;
+  gap: 3px;
+  margin-top: 4px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(222, 220, 255, 0.35);
+  text-align: left;
+}
+
+.site-footer .site-footer-notes p {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.7;
+  color: #fff;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.site-footer .site-footer-notes a {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* Desktop-only home extras are hidden on phones. */
+.desktop-home-extras {
+  display: none;
+}
+
+@media (min-width: 900px) {
+  .site-footer .site-footer-notes p {
+    font-size: 13px;
+  }
+
+  /* Desktop home: one centered column — art, wide search row, feature cards, shortcut chips. */
+  .original-home {
+    grid-template-columns: minmax(0, 860px) !important;
+    justify-content: center;
+    align-items: start;
+    column-gap: 0 !important;
+    row-gap: 18px;
+    padding-bottom: 28px;
+  }
+
+  .original-home .original-home-visual {
+    justify-self: center;
+    width: 460px;
+  }
+
+  .original-home .original-home-controls {
+    width: 100% !important;
+    max-width: 860px;
+    margin: 0 auto !important;
+    align-self: start !important;
+  }
+
+  .original-home .original-home-form {
+    flex-direction: row !important;
+    align-items: center;
+    gap: 12px;
+    max-width: 760px;
+    margin: 0 auto;
+  }
+
+  .original-home .original-home-form .search-input {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .original-home .original-home-form .art-button {
+    flex: 0 0 200px;
+    width: 200px !important;
+    height: auto !important;
+  }
+
+  .original-home .original-quick-actions {
+    display: none !important;
+  }
+
+  .desktop-home-extras {
+    display: grid;
+    gap: 18px;
+    max-width: 860px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .desktop-feature-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .desktop-feature-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 16px;
+    border: 2px solid #344aa3;
+    border-radius: 10px;
+    color: #1f2a6b;
+    text-decoration: none;
+    background: #e6ecff;
+    transition: transform 0.15s ease, background 0.15s ease;
+  }
+
+  .desktop-feature-card.tone-violet { background: #e9e4ff; }
+  .desktop-feature-card.tone-pink { background: #ffe9f1; border-color: #8a3f78; }
+
+  .desktop-feature-card:hover,
+  .desktop-feature-card:focus-visible {
+    transform: translateY(-2px);
+    background: #f4f6ff;
+  }
+
+  .desktop-feature-card .desktop-feature-icon {
+    flex: 0 0 auto;
+    width: 44px !important;
+  }
+
+  .desktop-feature-text {
+    display: grid;
+    gap: 2px;
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .desktop-feature-text strong {
+    font-size: 18px;
+    font-weight: 700;
+  }
+
+  .desktop-feature-text span {
+    font-size: 13px;
+    color: #4a529a;
+  }
+
+  .desktop-feature-chevron {
+    font-size: 26px;
+    line-height: 1;
+    color: #344aa3;
+  }
+
+  .desktop-shortcut-chips {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .desktop-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 18px;
+    border-radius: 999px;
+    border: 1px solid #c5c9f3;
+    background: #fff;
+    color: #1f2a6b;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .desktop-chip.is-primary {
+    background: #2f48c9;
+    border-color: #2f48c9;
+    color: #fff;
+  }
+
+  .desktop-chip .desktop-chip-icon {
+    width: 20px !important;
+  }
+}

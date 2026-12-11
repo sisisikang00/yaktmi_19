@@ -48,6 +48,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <span className="reference-footer-year">2026.</span>
           </span>
           <p>의약품 정보 제공 · 식품의약품안전처</p>
+          <div className="site-footer-notes">
+            <p>※ 참고용 정보이며 진단·처방을 대신하지 않습니다. 복용 전 의사·약사와 상담하세요.</p>
+            <p>데이터 출처: 식품의약품안전처 e약은요 · 의약품 제품 허가정보 · 낱알식별 정보 (공공데이터포털)</p>
+            <p>도감·보관함 정보는 이 기기의 브라우저에만 저장됩니다.</p>
+            <p>문의: <a href="mailto:sisisikang0@gmail.com">sisisikang0@gmail.com</a></p>
+          </div>
         </footer>
         <DesktopFooter />
         <Suspense fallback={<NavigationLinks />}><Navigation /></Suspense>

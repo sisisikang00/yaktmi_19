@@ -1,6 +1,6 @@
 // Display-only source rectangles: artwork, lettering and the pink period are unchanged.
 const slices = {
-  logo: [200,100,382,161], slogan:[0,270,768,137],
+  logo: [200,100,382,161], slogan:[0,270,768,135],
   homeTitle:[0,55,768,215], cloud:[407,669,58,34],
   search:[30,818,708,122], photo:[29,961,351,223], shape:[388,961,351,223],
   meadowLeft:[0,580,279,78], meadowRight:[510,580,258,78], landscape:[0,1205,768,160],

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { AppShell } from "@/components/app-shell";
 import "./globals.css";
 import "./reference-screens.css";
+import "./final-touches.css";
 import "./desktop-screens.css";
 
 export const metadata: Metadata = {
