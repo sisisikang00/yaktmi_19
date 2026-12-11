@@ -1,0 +1,482 @@
+[
+  {
+    "name": "hero-logo",
+    "source": "yack (1).png",
+    "box": [
+      448,
+      115,
+      313,
+      129
+    ],
+    "transparent": true,
+    "mode": "light"
+  },
+  {
+    "name": "hero-emphasis",
+    "source": "yack (1).png",
+    "box": [
+      394,
+      110,
+      44,
+      57
+    ],
+    "transparent": true,
+    "mode": "light"
+  },
+  {
+    "name": "hero-tagline",
+    "source": "yack (1).png",
+    "box": [
+      506,
+      252,
+      198,
+      30
+    ],
+    "transparent": true,
+    "mode": "light"
+  },
+  {
+    "name": "hero-slogan",
+    "source": "yack (1).png",
+    "box": [
+      441,
+      290,
+      343,
+      94
+    ],
+    "transparent": true,
+    "mode": "light"
+  },
+  {
+    "name": "hero-character",
+    "source": "yack (1).png",
+    "box": [
+      833,
+      182,
+      193,
+      204
+    ],
+    "transparent": true,
+    "mode": "light"
+  },
+  {
+    "name": "cloud",
+    "source": "yack (2).png",
+    "box": [
+      810,
+      802,
+      72,
+      39
+    ],
+    "transparent": true,
+    "mode": "light"
+  },
+  {
+    "name": "ghost-cloud-left",
+    "source": "yack (1).png",
+    "box": [
+      0,
+      199,
+      110,
+      58
+    ],
+    "transparent": true,
+    "mode": "ghost"
+  },
+  {
+    "name": "ghost-cloud-right",
+    "source": "yack (1).png",
+    "box": [
+      1348,
+      234,
+      113,
+      57
+    ],
+    "transparent": true,
+    "mode": "ghost"
+  },
+  {
+    "name": "body-cloud-left",
+    "source": "yack (1).png",
+    "box": [
+      25,
+      592,
+      94,
+      44
+    ],
+    "transparent": true,
+    "mode": "decoration"
+  },
+  {
+    "name": "body-cloud-right",
+    "source": "yack (1).png",
+    "box": [
+      1365,
+      640,
+      100,
+      38
+    ],
+    "transparent": true,
+    "mode": "decoration"
+  },
+  {
+    "name": "white-spark",
+    "source": "yack (1).png",
+    "box": [
+      1018,
+      162,
+      45,
+      43
+    ],
+    "transparent": true,
+    "mode": "decoration"
+  },
+  {
+    "name": "small-white-spark",
+    "source": "yack (1).png",
+    "box": [
+      140,
+      225,
+      22,
+      25
+    ],
+    "transparent": true,
+    "mode": "decoration"
+  },
+  {
+    "name": "spark-trail",
+    "source": "yack (1).png",
+    "box": [
+      1064,
+      171,
+      56,
+      43
+    ],
+    "transparent": true,
+    "mode": "decoration"
+  },
+  {
+    "name": "spark",
+    "source": "yack (2).png",
+    "box": [
+      770,
+      805,
+      26,
+      27
+    ],
+    "transparent": true,
+    "mode": "light"
+  },
+  {
+    "name": "hero-land-left",
+    "source": "yack (1).png",
+    "box": [
+      0,
+      262,
+      442,
+      169
+    ],
+    "transparent": true,
+    "mode": "scenery"
+  },
+  {
+    "name": "hero-land-right",
+    "source": "yack (1).png",
+    "box": [
+      1024,
+      297,
+      463,
+      134
+    ],
+    "transparent": true,
+    "mode": "scenery"
+  },
+  {
+    "name": "hero-grass",
+    "source": "yack (1).png",
+    "box": [
+      437,
+      390,
+      587,
+      18
+    ],
+    "transparent": true,
+    "mode": "scenery"
+  },
+  {
+    "name": "lower-land",
+    "source": "yack (1).png",
+    "box": [
+      0,
+      732,
+      1487,
+      103
+    ],
+    "transparent": true,
+    "mode": "scenery"
+  },
+  {
+    "name": "footer-land",
+    "source": "yack (1).png",
+    "box": [
+      884,
+      900,
+      582,
+      115
+    ],
+    "transparent": true,
+    "mode": "footer"
+  },
+  {
+    "name": "nav-home",
+    "source": "yack (2).png",
+    "box": [
+      885,
+      126,
+      47,
+      42
+    ],
+    "transparent": true,
+    "mode": "light"
+  },
+  {
+    "name": "nav-search",
+    "source": "yack (2).png",
+    "box": [
+      965,
+      126,
+      44,
+      42
+    ],
+    "transparent": true,
+    "mode": "light"
+  },
+  {
+    "name": "nav-book",
+    "source": "yack (2).png",
+    "box": [
+      1038,
+      126,
+      47,
+      40
+    ],
+    "transparent": true,
+    "mode": "light"
+  },
+  {
+    "name": "nav-saved",
+    "source": "yack (2).png",
+    "box": [
+      1119,
+      126,
+      39,
+      42
+    ],
+    "transparent": true,
+    "mode": "light"
+  },
+  {
+    "name": "pill",
+    "source": "yack (2).png",
+    "box": [
+      1236,
+      490,
+      52,
+      52
+    ],
+    "transparent": true,
+    "mode": "light"
+  },
+  {
+    "name": "camera",
+    "source": "yack (2).png",
+    "box": [
+      1161,
+      490,
+      57,
+      49
+    ],
+    "transparent": true,
+    "mode": "light"
+  },
+  {
+    "name": "card-search-icon",
+    "source": "yack (2).png",
+    "box": [
+      773,
+      654,
+      64,
+      62
+    ],
+    "transparent": true,
+    "mode": "light"
+  },
+  {
+    "name": "card-book-icon",
+    "source": "yack (2).png",
+    "box": [
+      1038,
+      654,
+      64,
+      62
+    ],
+    "transparent": true,
+    "mode": "light"
+  },
+  {
+    "name": "card-saved-icon",
+    "source": "yack (2).png",
+    "box": [
+      1295,
+      655,
+      65,
+      61
+    ],
+    "transparent": true,
+    "mode": "light"
+  },
+  {
+    "name": "card-search-copy",
+    "source": "yack (1).png",
+    "box": [
+      333,
+      561,
+      168,
+      70
+    ],
+    "transparent": true,
+    "mode": "light"
+  },
+  {
+    "name": "card-book-copy",
+    "source": "yack (1).png",
+    "box": [
+      721,
+      561,
+      163,
+      70
+    ],
+    "transparent": true,
+    "mode": "light"
+  },
+  {
+    "name": "card-saved-copy",
+    "source": "yack (1).png",
+    "box": [
+      1100,
+      561,
+      147,
+      70
+    ],
+    "transparent": true,
+    "mode": "light"
+  },
+  {
+    "name": "card-search-frame",
+    "source": "yack (1).png",
+    "box": [
+      187,
+      529,
+      362,
+      135
+    ],
+    "transparent": true,
+    "mode": "light"
+  },
+  {
+    "name": "card-search-fill",
+    "source": "yack (1).png",
+    "box": [
+      207,
+      549,
+      2,
+      95
+    ],
+    "transparent": false,
+    "mode": "light"
+  },
+  {
+    "name": "card-book-frame",
+    "source": "yack (1).png",
+    "box": [
+      573,
+      530,
+      358,
+      134
+    ],
+    "transparent": true,
+    "mode": "light"
+  },
+  {
+    "name": "card-book-fill",
+    "source": "yack (1).png",
+    "box": [
+      593,
+      550,
+      2,
+      94
+    ],
+    "transparent": false,
+    "mode": "light"
+  },
+  {
+    "name": "card-saved-frame",
+    "source": "yack (1).png",
+    "box": [
+      954,
+      530,
+      346,
+      134
+    ],
+    "transparent": true,
+    "mode": "light"
+  },
+  {
+    "name": "card-saved-fill",
+    "source": "yack (1).png",
+    "box": [
+      974,
+      550,
+      2,
+      94
+    ],
+    "transparent": false,
+    "mode": "light"
+  },
+  {
+    "name": "header-logo",
+    "source": "yack (1).png",
+    "box": [
+      205,
+      17,
+      128,
+      51
+    ],
+    "transparent": true,
+    "mode": "footer"
+  },
+  {
+    "name": "footer-logo",
+    "source": "yack (1).png",
+    "box": [
+      103,
+      852,
+      97,
+      40
+    ],
+    "transparent": true,
+    "mode": "footer"
+  },
+  {
+    "name": "search-button",
+    "source": "yack (1).png",
+    "box": [
+      991,
+      436,
+      174,
+      63
+    ],
+    "transparent": true,
+    "mode": "light"
+  }
+]

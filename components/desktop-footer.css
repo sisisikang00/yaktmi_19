@@ -1,0 +1,33 @@
+.desktop-footer { display: none; }
+
+@media (min-width: 1024px) {
+  .site-shell > :is(.site-footer, .world-landscape) { display: none !important; }
+  .desktop-footer {
+    display: block;
+    width: 100%;
+    flex-shrink: 0;
+    container-type: inline-size;
+    background: linear-gradient(110deg, #0c308c, #0c2a83);
+    color: #fff;
+    font-family: Arial, "Malgun Gothic", sans-serif;
+  }
+  .pc-footer {
+    --u: calc(100cqw / 1487);
+    position: relative;
+    height: calc(223 * var(--u));
+    padding: calc(17 * var(--u)) calc(103 * var(--u));
+  }
+  .desktop-footer img { display: block; max-width: none; height: auto; }
+  .pc-footerHeading {
+    width: calc(765 * var(--u)); height: calc(55 * var(--u));
+    display: flex; align-items: flex-start; gap: calc(30 * var(--u));
+    border-bottom: calc(1 * var(--u)) solid #4a64ac;
+  }
+  .pc-footerBrand { display: flex; align-items: center; gap: calc(11 * var(--u)); font-size: calc(18.5 * var(--u)); font-weight: 900; white-space: nowrap; }
+  .pc-footerBrand img { width: calc(97 * var(--u)); }
+  .pc-footerSource { margin-top: calc(9 * var(--u)); padding-left: calc(29 * var(--u)); border-left: calc(1 * var(--u)) solid #a5b4e4; font-size: calc(16 * var(--u)); line-height: 1.4; white-space: nowrap; }
+  .pc-footerNotes { margin-top: calc(8 * var(--u)); font-size: calc(15 * var(--u)); line-height: calc(26 * var(--u)); position: relative; z-index: 1; }
+  .pc-footerNotes p { margin: 0; }
+  .pc-footerNotes a { text-decoration: underline; text-underline-offset: calc(2 * var(--u)); }
+  .pc-footerLand { position: absolute; right: calc(21 * var(--u)); bottom: calc(43 * var(--u)); width: calc(582 * var(--u)); pointer-events: none; }
+}

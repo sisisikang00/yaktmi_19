@@ -1,5 +1,38 @@
 @import "tailwindcss";
 
+/* Desktop homepage composition. The portrait/mobile screen remains unchanged. */
+.desktop-home { display: none; }
+@media (min-width: 768px) {
+  .site-shell:has(.desktop-home:not([style*="display: none"]):not([hidden])) .original-home { display: none; }
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) { background: #d9d4ff; }
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) .site-shell { max-width: none; border: 0; padding-bottom: 0; background: #d9d4ff; }
+  .site-shell:has(.desktop-home:not([style*="display: none"]):not([hidden])) > .site-masthead { height: 60px; padding: 0 max(32px, calc((100vw - 1120px) / 2)); background: #0d3bcf; }
+  .site-shell:has(.desktop-home:not([style*="display: none"]):not([hidden])) .reference-brand-cloud { width: 38px; display: block; }
+  .site-shell:has(.desktop-home:not([style*="display: none"]):not([hidden])) .site-wordmark-pixel { width: 112px; display: block; }
+  .site-shell:has(.desktop-home:not([style*="display: none"]):not([hidden])) .site-signature { padding-left: 18px; border-left: 2px solid #fff; font-size: 18px; }
+  .site-shell:has(.desktop-home:not([style*="display: none"]):not([hidden])) > .bottom-nav { position: absolute; top: 0; bottom: auto !important; right: max(32px, calc((100vw - 1120px) / 2)); left: auto; width: auto; height: 60px !important; transform: none; display: flex; gap: 9px; padding: 0; border: 0; background: transparent; }
+  .site-shell:has(.desktop-home:not([style*="display: none"]):not([hidden])) > .bottom-nav a { min-width: 84px; min-height: 60px; padding: 0 11px; color: #fff; font-size: 14px; border: 0; box-shadow: none; background: transparent; }
+  .site-shell:has(.desktop-home:not([style*="display: none"]):not([hidden])) > .bottom-nav a[aria-current] { background: transparent; border-bottom: 3px solid #fff; }
+  .site-shell:has(.desktop-home:not([style*="display: none"]):not([hidden])) > .bottom-nav a:hover { background: #2853dc; }
+  .site-shell:has(.desktop-home:not([style*="display: none"]):not([hidden])) > .bottom-nav .pixel-icon { width: 23px; height: 23px; }
+  .original-home { display: none; }
+  .desktop-home { display: block; }
+  .desktop-hero { position: relative; display: flex; justify-content: center; align-items: center; min-height: 245px; overflow: hidden; background: linear-gradient(180deg, #b1bdf8 0%, #dce0ff 82%); border-bottom: 4px solid #0d3bcf; }
+  .desktop-hero-copy { position: relative; z-index: 2; width: 310px; margin-right: 70px; text-align: center; }
+  .desktop-logo { width: 250px; margin: 0 auto 2px; }.desktop-hero-copy p { margin: 0 0 7px; color: #102b83; font-size: 19px; font-weight: 900; }.desktop-slogan { width: 285px; margin: auto; }
+  .desktop-potion-wrap { position: relative; z-index: 2; display: flex; align-items: center; justify-content: center; width: 230px; height: 210px; }.desktop-potion-wrap > .potion-character { width: 185px; }
+  .desktop-spark { position: absolute; color: #ffda2d; font-size: 30px; text-shadow: 2px 0 #102b83, -2px 0 #102b83, 0 2px #102b83, 0 -2px #102b83; }.desktop-spark-left { left: 0; top: 42px; }.desktop-spark-right { right: -2px; bottom: 46px; }
+  .desktop-cloud { position: absolute; width: 78px; opacity: .92; }.desktop-cloud-left { left: 16%; top: 49px; }.desktop-cloud-right { right: 14%; top: 36px; }.desktop-meadow { position: absolute; right: 0; bottom: 0; left: 0; display: flex; height: 54px; align-items: flex-end; }.desktop-meadow .original-art { width: 50%; }
+  .desktop-home-body { max-width: 980px; margin: 0 auto; padding: 22px 24px 28px; }.desktop-search-form { display: flex; gap: 10px; max-width: 610px; margin: 0 auto 24px; }.desktop-search-input { display: flex; align-items: center; flex: 1; gap: 10px; height: 44px; padding: 0 14px; background: #fff; border: 3px solid #102b83; box-shadow: 3px 3px 0 #9da8e4; }.desktop-search-input .pixel-icon { width: 24px; height: 24px; }.desktop-search-input input { width: 100%; border: 0; outline: 0; color: #102b83; font-size: 15px; }.desktop-search-input input::placeholder { color: #8188a2; }.desktop-search-button { min-width: 128px; border: 3px solid #102b83; background: #0d3bcf; color: #fff; box-shadow: 3px 3px 0 #8291df; font-weight: 900; }.desktop-search-button:hover { background: #2853dc; }
+  .desktop-feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }.desktop-feature-card { display: flex; align-items: center; gap: 14px; min-height: 96px; padding: 15px 17px; border: 3px solid #102b83; box-shadow: 3px 3px 0 #a2a5dd; }.desktop-feature-card:hover { transform: translateY(-2px); }.desktop-feature-card.tone-blue { background: #c6e3ff; }.desktop-feature-card.tone-lavender { background: #dcd5ff; }.desktop-feature-card.tone-coral { background: #ffd0df; }.desktop-feature-icon { width: 48px; height: 48px; }.desktop-feature-card span { display: flex; flex: 1; flex-direction: column; gap: 4px; }.desktop-feature-card strong { font-size: 18px; }.desktop-feature-card small { font-size: 12px; }.desktop-feature-card b { font-size: 30px; line-height: 1; }
+  .desktop-quick-tags { display: flex; justify-content: center; gap: 12px; margin-top: 24px; }.desktop-quick-tags a { padding: 8px 16px; border: 2px solid #8090d7; border-radius: 18px; background: #fff; color: #102b83; font-size: 12px; font-weight: 800; }.desktop-quick-tags a.is-active { background: #0d3bcf; border-color: #0d3bcf; color: #fff; }
+  .site-shell:has(.desktop-home:not([style*="display: none"]):not([hidden])) > .world-landscape { display: block; height: 72px; margin: 0; overflow: hidden; background: #d9d4ff; }.site-shell:has(.desktop-home:not([style*="display: none"]):not([hidden])) > .world-landscape .original-art { height: 100%; object-fit: cover; }
+  .site-shell:has(.desktop-home:not([style*="display: none"]):not([hidden])) > .site-footer { min-height: 130px; padding: 24px max(32px, calc((100vw - 980px) / 2)); background: #102b83; color: #fff; }.site-shell:has(.desktop-home:not([style*="display: none"]):not([hidden])) > .site-footer p { max-width: 760px; margin: 0; line-height: 1.8; }.site-shell:has(.desktop-home:not([style*="display: none"]):not([hidden])) > .site-footer p::after { content: "\A 참고용 정보이며 진단·처방을 대신하지 않습니다.\A 복용 전 의사·약사와 상담하세요.  ·  데이터 출처 안내  ·  문의: sisisitang@gmail.com"; white-space: pre; }
+}
+@media (max-width: 1023px) {
+  .site-shell:has(.desktop-home:not([style*="display: none"]):not([hidden])) .original-home { display: flex; }
+}
+
 :root {
   --blue:#244CC5; --coral:#FF8278; --lavender:#D9CCF2; --mist:#D9E5EA;
   --navy:#081B66; --white:#FFFFFF; --foreground:#081B66; --background:#D9CCF2;
@@ -206,4 +239,51 @@ body{background:linear-gradient(#b8c9f7,#d9ccf2);min-width:320px}
   font-size: 12px;
   font-weight: 400;
   line-height: 1.6;
+}
+
+/* Final desktop reference overrides: keep the homepage full-bleed and preserve crisp source crops. */
+@media (min-width: 1024px) {
+  .site-shell:has(.desktop-home:not([style*="display: none"]):not([hidden])) { width: 100%; max-width: none !important; margin: 0; }
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) .side-scenery { display: none !important; }
+  .site-shell:has(.desktop-home:not([style*="display: none"]):not([hidden])) .desktop-logo { width: 250px !important; height: auto !important; }
+  .site-shell:has(.desktop-home:not([style*="display: none"]):not([hidden])) .desktop-slogan { width: 285px !important; height: auto !important; }
+  .site-shell:has(.desktop-home:not([style*="display: none"]):not([hidden])) .desktop-hero-copy { width: 310px; margin-right: 45px; }
+  .site-shell:has(.desktop-home:not([style*="display: none"]):not([hidden])) .desktop-meadow { height: 54px; }
+  .site-shell:has(.desktop-home:not([style*="display: none"]):not([hidden])) .desktop-meadow > .original-art { width: 50% !important; height: auto !important; }
+  .site-shell:has(.desktop-home:not([style*="display: none"]):not([hidden])) .desktop-potion-wrap > .potion-character { width: 185px !important; }
+}
+
+/* The supplied desktop reference is already wide at tablet-sized browser captures. */
+@media (min-width: 768px) and (max-width: 1023px) {
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) { min-width: 0; background: #d9d4ff; }
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) .site-shell { width: 100%; max-width: none !important; margin: 0; border: 0; padding-bottom: 0; }
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) .side-scenery { display: none !important; }
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) .desktop-home { display: block !important; }
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) .original-home { display: none !important; }
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) .site-masthead { height: 60px; padding: 0 7.5%; background: #0d3bcf; }
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) .site-wordmark-pixel { display: block; width: 112px; }
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) .reference-brand-cloud { display: block; width: 38px; }
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) .site-signature { color: #fff; border-left: 2px solid #fff; padding-left: 18px; font-size: 18px; }
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) .bottom-nav { position: absolute; top: 0; bottom: auto !important; right: 7.5%; left: auto; width: auto; height: 60px !important; display: flex; transform: none; padding: 0; border: 0; background: transparent; }
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) .bottom-nav a { min-width: 78px; height: 60px; min-height: 60px; flex-direction: row; gap: 8px; padding: 0 9px; color: #fff; font-size: 13px; background: transparent; border: 0; box-shadow: none; }
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) .bottom-nav a[aria-current] { background: transparent; border-bottom: 3px solid #fff; }
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) .bottom-nav .pixel-icon { width: 22px; height: 22px; }
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) .desktop-hero { min-height: 245px; }
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) .desktop-logo { width: 250px !important; height: auto !important; }
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) .desktop-slogan { width: 285px !important; height: auto !important; }
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) .desktop-hero-copy { width: 310px; margin-right: 35px; }
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) .desktop-meadow { height: 54px; }
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) .desktop-meadow > .original-art { width: 50% !important; height: auto !important; }
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) .desktop-potion-wrap > .potion-character { width: 185px !important; }
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) .desktop-home-body { max-width: 980px; padding: 22px 7.5% 28px; }
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) .desktop-feature-card { min-height: 96px; }
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) > .site-footer { width: 100%; }
+}
+
+@media (min-width: 768px) {
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) .desktop-hero-copy { transform: translateX(32px); }
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) .desktop-home-body { padding-top: 12px; }
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) > .site-shell > .world-landscape { height: 38px; }
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) > .site-shell > .site-footer { min-height: 160px; position: relative; overflow: hidden; }
+  body:has(.desktop-home:not([style*="display: none"]):not([hidden])) > .site-shell > .site-footer::after { content: ""; position: absolute; right: 2%; bottom: 12px; width: 390px; height: 86px; background: url("/brand/home-original.png") center bottom / 410px auto no-repeat; image-rendering: pixelated; pointer-events: none; }
 }

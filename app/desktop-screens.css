@@ -1,0 +1,94 @@
+.desktop-shape-search { display: none; }
+
+/* Expand only the active PC search / medicine-library screen. */
+@media (min-width: 1024px) {
+  body:has(.bottom-nav:is([data-page="/search"], [data-page="/library"], [data-page="/identify"])) .side-scenery {
+    display: none;
+  }
+
+  .site-shell:has(> .bottom-nav:is([data-page="/search"], [data-page="/library"], [data-page="/identify"])) {
+    width: 100%;
+    max-width: none;
+    margin-inline: 0;
+    border-inline: 0;
+  }
+
+  .site-shell:has(> .bottom-nav:is([data-page="/search"], [data-page="/library"], [data-page="/identify"])) > .site-masthead,
+  :is(.search-page, .library-page, .identify-page) > .scene-header {
+    padding-inline: clamp(32px, 4vw, 80px);
+  }
+
+  :is(.search-page, .library-page, .identify-page) > .page-body {
+    width: 100%;
+    max-width: none;
+    padding-inline: clamp(32px, 4vw, 80px);
+  }
+
+  .site-shell:has(> .bottom-nav:is([data-page="/search"], [data-page="/library"], [data-page="/identify"])) > .bottom-nav {
+    width: 100%;
+    left: 0;
+    transform: none;
+    padding-inline: clamp(32px, 4vw, 80px);
+  }
+
+  .search-page .search-workspace {
+    display: block;
+  }
+
+  .search-page .desktop-shape-search {
+    display: inline-flex;
+    flex-shrink: 0;
+    gap: 10px;
+    min-width: 180px;
+    padding-inline: 18px;
+    background: #e8dfff;
+    color: var(--navy);
+  }
+
+  .search-page .desktop-shape-search .pixel-icon {
+    width: 26px;
+    height: 26px;
+  }
+
+  .search-page .desktop-shape-search:hover { background: #d4caff; }
+  .search-page .filter-tabs .identify-link { display: none; }
+
+  .search-page .result-list {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+    gap: 20px;
+  }
+
+  .library-page .library-grid:not(.list-view) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .identify-page .identification-details,
+  .identify-page .upload-area,
+  .identify-page .page-body > .notice {
+    width: 100%;
+    max-width: none;
+  }
+
+  .identify-page .identify-form { padding: 24px; }
+  .identify-page .form-grid { gap: 24px; }
+  .identify-page .field { font-size: 15px; }
+  .identify-page .field input,
+  .identify-page .field select { min-height: 48px; font-size: 16px; }
+  .identify-page .scene-heading-row { min-height: 138px; }
+  .identify-page .scene-heading-row h1 { font-size: 36px; }
+  .identify-page .scene-heading-row > .potion-character { width: 124px; }
+
+  /* One gentle double heartbeat every five seconds, on every PC potion. */
+  .pc-home .pc-character,
+  .potion-character > .potion-motion {
+    transform-origin: center bottom;
+    animation: pc-potion-heartbeat 5s ease-in-out infinite;
+  }
+
+  @keyframes pc-potion-heartbeat {
+    0%, 32%, 64%, 100% { transform: scale(1); }
+    16% { transform: scale(1.06); }
+    48% { transform: scale(1.04); }
+  }
+}

@@ -3,7 +3,7 @@
   display: none;
 }
 
-.site-shell:has(:is(.original-home, .search-page, .library-page, .storage-page)) > .site-masthead {
+.site-shell:has(:is(.original-home:not([style*="display: none"]):not([hidden]), .search-page, .library-page, .storage-page)) > .site-masthead {
   display: flex;
   justify-content: flex-start;
   align-items: center;
@@ -14,27 +14,27 @@
   border: 0;
 }
 
-.site-shell:has(:is(.original-home, .search-page, .library-page)) > .site-masthead {
+.site-shell:has(:is(.original-home:not([style*="display: none"]):not([hidden]), .search-page, .library-page)) > .site-masthead {
   padding-inline: max(16px, calc((100% - 820px) / 2));
 }
 
-.site-shell:has(:is(.original-home, .search-page, .library-page)) .reference-brand-cloud {
+.site-shell:has(:is(.original-home:not([style*="display: none"]):not([hidden]), .search-page, .library-page)) .reference-brand-cloud {
   display: block;
   width: clamp(29px, 8vw, 46px);
 }
 
-.site-shell:has(:is(.original-home, .search-page, .library-page, .storage-page)) .site-masthead .site-wordmark-text {
+.site-shell:has(:is(.original-home:not([style*="display: none"]):not([hidden]), .search-page, .library-page, .storage-page)) .site-masthead .site-wordmark-text {
   display: none;
 }
 
-.site-shell:has(:is(.original-home, .search-page, .library-page, .storage-page)) .site-masthead .site-wordmark-pixel {
+.site-shell:has(:is(.original-home:not([style*="display: none"]):not([hidden]), .search-page, .library-page, .storage-page)) .site-masthead .site-wordmark-pixel {
   display: block;
   width: clamp(106px, 29vw, 148px);
   height: auto;
   overflow: hidden;
 }
 
-.site-shell:has(:is(.original-home, .search-page, .library-page, .storage-page)) .site-masthead .site-signature {
+.site-shell:has(:is(.original-home:not([style*="display: none"]):not([hidden]), .search-page, .library-page, .storage-page)) .site-masthead .site-signature {
   border-left: 2px solid #fff;
   padding-left: clamp(10px, 3vw, 25px);
   color: #fff;
@@ -208,7 +208,7 @@
   gap: 4px;
 }
 
-.site-shell:has(.original-home) > .site-masthead {
+.site-shell:has(.original-home:not([style*="display: none"]):not([hidden])) > .site-masthead {
   background: #344aa3;
 }
 

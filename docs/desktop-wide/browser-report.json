@@ -1,0 +1,317 @@
+{
+  "desktop": [
+    {
+      "width": 1024,
+      "page": "search",
+      "shell": 1009,
+      "body": 1009,
+      "clientWidth": 1009,
+      "scroll": 1009,
+      "animations": [
+        "pc-potion-heartbeat",
+        "pc-potion-heartbeat"
+      ]
+    },
+    {
+      "width": 1024,
+      "page": "library",
+      "shell": 1009,
+      "body": 1009,
+      "clientWidth": 1009,
+      "scroll": 1009,
+      "animations": [
+        "pc-potion-heartbeat",
+        "pc-potion-heartbeat"
+      ]
+    },
+    {
+      "width": 1024,
+      "page": "identify",
+      "shell": 1009,
+      "body": 1009,
+      "clientWidth": 1009,
+      "scroll": 1009,
+      "animations": [
+        "pc-potion-heartbeat"
+      ]
+    },
+    {
+      "width": 1487,
+      "page": "search",
+      "shell": 1472,
+      "body": 1472,
+      "clientWidth": 1472,
+      "scroll": 1472,
+      "animations": [
+        "pc-potion-heartbeat",
+        "pc-potion-heartbeat"
+      ]
+    },
+    {
+      "width": 1487,
+      "page": "library",
+      "shell": 1472,
+      "body": 1472,
+      "clientWidth": 1472,
+      "scroll": 1472,
+      "animations": [
+        "pc-potion-heartbeat",
+        "pc-potion-heartbeat"
+      ]
+    },
+    {
+      "width": 1487,
+      "page": "identify",
+      "shell": 1472,
+      "body": 1472,
+      "clientWidth": 1472,
+      "scroll": 1472,
+      "animations": [
+        "pc-potion-heartbeat"
+      ]
+    },
+    {
+      "width": 1920,
+      "page": "search",
+      "shell": 1905,
+      "body": 1905,
+      "clientWidth": 1905,
+      "scroll": 1905,
+      "animations": [
+        "pc-potion-heartbeat",
+        "pc-potion-heartbeat"
+      ]
+    },
+    {
+      "width": 1920,
+      "page": "library",
+      "shell": 1905,
+      "body": 1905,
+      "clientWidth": 1905,
+      "scroll": 1905,
+      "animations": [
+        "pc-potion-heartbeat",
+        "pc-potion-heartbeat"
+      ]
+    },
+    {
+      "width": 1920,
+      "page": "identify",
+      "shell": 1905,
+      "body": 1905,
+      "clientWidth": 1905,
+      "scroll": 1905,
+      "animations": [
+        "pc-potion-heartbeat"
+      ]
+    }
+  ],
+  "mobile": [
+    {
+      "width": 375,
+      "page": "search",
+      "unchanged": true
+    },
+    {
+      "width": 375,
+      "page": "library",
+      "unchanged": true
+    },
+    {
+      "width": 375,
+      "page": "saved",
+      "unchanged": true
+    },
+    {
+      "width": 375,
+      "page": "shape",
+      "unchanged": true
+    },
+    {
+      "width": 375,
+      "page": "photo",
+      "unchanged": true
+    },
+    {
+      "width": 430,
+      "page": "search",
+      "unchanged": true
+    },
+    {
+      "width": 430,
+      "page": "library",
+      "unchanged": true
+    },
+    {
+      "width": 430,
+      "page": "saved",
+      "unchanged": true
+    },
+    {
+      "width": 430,
+      "page": "shape",
+      "unchanged": true
+    },
+    {
+      "width": 430,
+      "page": "photo",
+      "unchanged": true
+    },
+    {
+      "width": 768,
+      "page": "search",
+      "unchanged": true
+    },
+    {
+      "width": 768,
+      "page": "library",
+      "unchanged": true
+    },
+    {
+      "width": 768,
+      "page": "saved",
+      "unchanged": true
+    },
+    {
+      "width": 768,
+      "page": "shape",
+      "unchanged": true
+    },
+    {
+      "width": 768,
+      "page": "photo",
+      "unchanged": true
+    }
+  ],
+  "heartbeat": [
+    {
+      "page": "/",
+      "duration": 5000,
+      "frames": [
+        1,
+        1.06,
+        1,
+        1.04,
+        1,
+        1.06
+      ]
+    },
+    {
+      "page": "/search",
+      "duration": 5000,
+      "frames": [
+        1,
+        1.06,
+        1,
+        1.04,
+        1,
+        1.06
+      ]
+    },
+    {
+      "page": "/library",
+      "duration": 5000,
+      "frames": [
+        1,
+        1.06,
+        1,
+        1.04,
+        1,
+        1.06
+      ]
+    },
+    {
+      "page": "/saved",
+      "duration": 5000,
+      "frames": [
+        1,
+        1.06,
+        1,
+        1.04,
+        1,
+        1.06
+      ]
+    },
+    {
+      "page": "/identify",
+      "duration": 5000,
+      "frames": [
+        1,
+        1.06,
+        1,
+        1.04,
+        1,
+        1.06
+      ]
+    }
+  ],
+  "navigation": [
+    {
+      "page": "/library",
+      "shellWidth": 1472
+    },
+    {
+      "page": "/saved",
+      "shellWidth": 1472
+    },
+    {
+      "page": "/",
+      "shellWidth": 1472
+    },
+    {
+      "page": "/identify",
+      "fromShapeSearch": true
+    }
+  ],
+  "footer": [
+    {
+      "page": "/",
+      "visible": "block",
+      "count": 1,
+      "hasDisclaimer": true,
+      "art": "/assets/desktop/footer-land.png"
+    },
+    {
+      "page": "/search",
+      "visible": "block",
+      "count": 1,
+      "hasDisclaimer": true,
+      "art": "/assets/desktop/footer-land.png"
+    },
+    {
+      "page": "/library",
+      "visible": "block",
+      "count": 1,
+      "hasDisclaimer": true,
+      "art": "/assets/desktop/footer-land.png"
+    },
+    {
+      "page": "/saved",
+      "visible": "block",
+      "count": 1,
+      "hasDisclaimer": true,
+      "art": "/assets/desktop/footer-land.png"
+    },
+    {
+      "page": "/identify",
+      "visible": "block",
+      "count": 1,
+      "hasDisclaimer": true,
+      "art": "/assets/desktop/footer-land.png"
+    },
+    {
+      "page": "/identify?mode=photo",
+      "visible": "block",
+      "count": 1,
+      "hasDisclaimer": true,
+      "art": "/assets/desktop/footer-land.png"
+    },
+    {
+      "page": "/medicines/000000001",
+      "visible": "block",
+      "count": 1,
+      "hasDisclaimer": true,
+      "art": "/assets/desktop/footer-land.png"
+    }
+  ]
+}

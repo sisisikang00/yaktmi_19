@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>약MI. PC 홈페이지</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; width: 100%; background: #0c2a83; scrollbar-width: none; }
+    main { position: relative; width: 100%; overflow: hidden; }
+    iframe { display: block; width: 1487px; height: 1058px; border: 0; transform-origin: top left; }
+  </style>
+</head>
+<body>
+  <main aria-label="PC 홈페이지 미리보기">
+    <iframe src="/" title="약MI. PC 홈페이지"></iframe>
+  </main>
+  <script>
+    const frame = document.querySelector('iframe');
+    const container = document.querySelector('main');
+    const pages = { search: '/search', library: '/library', identify: '/identify', photo: '/identify?mode=photo', saved: '/saved' };
+    const requestedPage = new URLSearchParams(window.location.search).get('page');
+    if (Object.hasOwn(pages, requestedPage)) frame.src = pages[requestedPage];
+    function fitDesktop() {
+      const scale = window.innerWidth / 1487;
+      frame.style.transform = `scale(${scale})`;
+      container.style.height = `${1058 * scale}px`;
+    }
+    fitDesktop();
+    window.addEventListener('resize', fitDesktop);
+  </script>
+</body>
+</html>

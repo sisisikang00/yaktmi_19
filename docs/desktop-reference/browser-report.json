@@ -1,0 +1,54 @@
+{
+  "sizes": [
+    {
+      "width": 1487,
+      "scroll": 1487,
+      "root": {
+        "x": 0,
+        "y": 0,
+        "width": 1487,
+        "height": 835
+      },
+      "form": {
+        "x": 324,
+        "y": 437,
+        "width": 841
+      },
+      "visible": "block"
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "root": {
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 575
+      },
+      "form": {
+        "x": 223.109375,
+        "y": 300.921875,
+        "width": 579.140625
+      },
+      "visible": "block"
+    },
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "root": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 1078.125
+      },
+      "form": {
+        "x": 418.34375,
+        "y": 564.234375,
+        "width": 1085.890625
+      },
+      "visible": "block"
+    }
+  ],
+  "links": [],
+  "errors": []
+}

@@ -4,9 +4,10 @@ import { Suspense } from "react";
 import { usePathname } from "next/navigation";
 import { OriginalArt } from "./original-art";
 import { PixelIcon, type IconName } from "./pixel-icon";
+import { DesktopFooter } from "./desktop-footer";
 const tabs: { label: string; href: string; icon: IconName }[] = [ { label: "홈", href: "/", icon: "home" }, { label: "검색", href: "/search", icon: "search" }, { label: "약 도감", href: "/library", icon: "book" }, { label: "보관함", href: "/saved", icon: "bookmark" } ];
 function NavigationLinks({ pathname }: { pathname?: string }) {
-  return <nav className="bottom-nav" aria-label="하단 메뉴">{tabs.map((tab) => { const active = tab.href === "/" ? pathname === "/" : pathname?.startsWith(tab.href) || (tab.href === "/search" && (pathname?.startsWith("/identify") || pathname?.startsWith("/medicines"))); return <Link key={tab.href} href={tab.href} aria-current={active ? "page" : undefined}><PixelIcon name={tab.icon} /><span>{tab.label}</span></Link>; })}</nav>;
+  return <nav className="bottom-nav" data-page={pathname} aria-label="하단 메뉴">{tabs.map((tab) => { const active = tab.href === "/" ? pathname === "/" : pathname?.startsWith(tab.href) || (tab.href === "/search" && (pathname?.startsWith("/identify") || pathname?.startsWith("/medicines"))); return <Link key={tab.href} href={tab.href} aria-current={active ? "page" : undefined}><PixelIcon name={tab.icon} /><span>{tab.label}</span></Link>; })}</nav>;
 }
 function Navigation() { return <NavigationLinks pathname={usePathname()} />; }
 export function AppShell({ children }: { children: React.ReactNode }) {
@@ -48,6 +49,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           </span>
           <p>의약품 정보 제공 · 식품의약품안전처</p>
         </footer>
+        <DesktopFooter />
         <Suspense fallback={<NavigationLinks />}><Navigation /></Suspense>
       </div>
     </>
