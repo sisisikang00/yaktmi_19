@@ -2,16 +2,16 @@
 @media (prefers-reduced-motion: no-preference) {
   .potion-character .potion-motion {
     transform-origin: 50% 85%;
-    animation: potion-heartbeat 1.3s ease-in-out infinite;
+    animation: potion-heartbeat 3s ease-in-out infinite;
   }
 }
 
 @keyframes potion-heartbeat {
   0%, 100% { transform: scale(1); }
-  14% { transform: scale(1.06); }
-  28% { transform: scale(1); }
-  42% { transform: scale(1.06); }
-  70% { transform: scale(1); }
+  12% { transform: scale(1.04); }
+  26% { transform: scale(1); }
+  38% { transform: scale(1.04); }
+  58% { transform: scale(1); }
 }
 
 /* Footer notes: disclaimer, data source, storage note and contact. */
