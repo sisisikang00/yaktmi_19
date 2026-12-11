@@ -1,17 +1,35 @@
-/* Heartbeat for every potion character: it swells and shrinks in place, no up/down float. */
+/* Heartbeat: only the header potion on each page and the sleeping potion on the saved page. */
 @media (prefers-reduced-motion: no-preference) {
-  .potion-character .potion-motion {
+  .scene-heading-row .potion-character .potion-motion,
+  .archive-sleep-scene .potion-character .potion-motion {
     transform-origin: 50% 85%;
-    animation: potion-heartbeat 3s ease-in-out infinite;
+    animation: potion-heartbeat 5s ease-in-out infinite;
+  }
+
+  /* Home hero potion: no heartbeat, a slow wander around its spot. */
+  .home-potion-stage .potion-character .potion-motion {
+    animation: potion-wander 10s ease-in-out infinite;
   }
 }
 
 @keyframes potion-heartbeat {
   0%, 100% { transform: scale(1); }
-  12% { transform: scale(1.04); }
-  26% { transform: scale(1); }
-  38% { transform: scale(1.04); }
-  58% { transform: scale(1); }
+  10% { transform: scale(1.035); }
+  22% { transform: scale(1); }
+  32% { transform: scale(1.035); }
+  50% { transform: scale(1); }
+}
+
+@keyframes potion-wander {
+  0%, 100% { transform: translate(-6px, 2px); }
+  25% { transform: translate(4px, -3px); }
+  50% { transform: translate(9px, 1px); }
+  75% { transform: translate(-2px, -4px); }
+}
+
+/* Icons cut from the sprite sheet: size by the crop's own ratio so no neighbouring pixels show above or below. */
+.pixel-icon {
+  height: auto !important;
 }
 
 /* Footer notes: disclaimer, data source, storage note and contact. */
