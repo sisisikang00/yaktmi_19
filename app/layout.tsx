@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { AppShell } from "@/components/app-shell";
 import "./globals.css";
 import "./reference-screens.css";
+import "./final-touches.css";
 
 export const metadata: Metadata = {
   title: { default: "약MI. | 먹기 전에 잠깐.", template: "%s | 약MI." },
