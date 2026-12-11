@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { OriginalArt } from "./original-art";
 import { PixelIcon, type IconName } from "./pixel-icon";
 import { DesktopFooter } from "./desktop-footer";
+import { DesktopHeader, DesktopNavigation } from "./desktop-header";
 const tabs: { label: string; href: string; icon: IconName }[] = [ { label: "홈", href: "/", icon: "home" }, { label: "검색", href: "/search", icon: "search" }, { label: "약 도감", href: "/library", icon: "book" }, { label: "보관함", href: "/saved", icon: "bookmark" } ];
 function NavigationLinks({ pathname }: { pathname?: string }) {
   return <nav className="bottom-nav" data-page={pathname} aria-label="하단 메뉴">{tabs.map((tab) => { const active = tab.href === "/" ? pathname === "/" : pathname?.startsWith(tab.href) || (tab.href === "/search" && (pathname?.startsWith("/identify") || pathname?.startsWith("/medicines"))); return <Link key={tab.href} href={tab.href} aria-current={active ? "page" : undefined}><PixelIcon name={tab.icon} /><span>{tab.label}</span></Link>; })}</nav>;
@@ -23,6 +24,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       </div>
       <div className="site-shell">
         <a className="skip-link" href="#main">본문으로 이동</a>
+        <Suspense fallback={<DesktopHeader />}><DesktopNavigation /></Suspense>
         <header className="site-masthead">
           <OriginalArt part="cloud" className="reference-brand-cloud" />
           <Link className="site-wordmark" href="/" aria-label="약MI. 홈">

@@ -1,0 +1,43 @@
+.desktop-header { display: none; }
+
+@media (min-width: 1024px) {
+  body > .site-shell {
+    padding-top: calc(84 * 100vw / 1487) !important;
+    padding-bottom: 0 !important;
+  }
+  body > .site-shell > .site-masthead,
+  body > .site-shell > .bottom-nav { display: none !important; }
+
+  .desktop-header {
+    --u: calc(100vw / 1487);
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 100;
+    height: calc(84 * var(--u));
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 calc(65 * var(--u)) 0 calc(131 * var(--u));
+    background: linear-gradient(110deg, #103fae, #0a2d94);
+    color: white;
+    font-family: Arial, "Malgun Gothic", sans-serif;
+  }
+  .desktop-header img { display: block; max-width: none; height: auto; }
+  .desktop-header-brand { display: flex; align-items: center; gap: calc(30 * var(--u)); }
+  .desktop-header-cloud { width: calc(43 * var(--u)); }
+  .desktop-header-brand > a > img { width: calc(128 * var(--u)); }
+  .desktop-header-signature {
+    border-left: calc(2 * var(--u)) solid #bdcafa;
+    padding-left: calc(24 * var(--u));
+    margin-left: calc(-5 * var(--u));
+    font-size: calc(23 * var(--u));
+    font-weight: 900;
+    letter-spacing: calc(-.6 * var(--u));
+    line-height: 1.1;
+  }
+  .desktop-header nav { position: absolute; left: calc(915 * var(--u)); right: calc(65 * var(--u)); display: flex; align-items: stretch; justify-content: space-between; height: 100%; }
+  .desktop-header nav > a { position: relative; display: flex; align-items: center; gap: calc(11 * var(--u)); font-size: calc(18 * var(--u)); font-weight: 800; white-space: nowrap; }
+  .desktop-header nav img { width: calc(31 * var(--u)); height: calc(31 * var(--u)); object-fit: contain; }
+  .desktop-header nav > a[aria-current]::after { content: ""; position: absolute; height: calc(3 * var(--u)); background: white; left: 0; right: 0; bottom: calc(18 * var(--u)); }
+  .desktop-header a:focus-visible { outline: 3px solid #ff77af; outline-offset: 5px; }
+}

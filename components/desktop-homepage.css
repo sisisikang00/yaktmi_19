@@ -25,24 +25,6 @@
   .pc-home a:focus-visible, .pc-home button:focus-visible {
     outline: calc(3 * var(--u)) solid #ff77af; outline-offset: calc(5 * var(--u));
   }
-  .pc-header {
-    height: calc(84 * var(--u)); position: relative;
-    background: linear-gradient(110deg, #103fae, #0a2d94); color: white;
-    display: flex; align-items: center; justify-content: space-between;
-    padding: 0 calc(65 * var(--u)) 0 calc(131 * var(--u));
-  }
-  .pc-brand { display: flex; align-items: center; gap: calc(30 * var(--u)); }
-  .pc-brandCloud { width: calc(43 * var(--u)); }
-  .pc-brand > a > img { width: calc(128 * var(--u)); }
-  .pc-signature {
-    border-left: calc(2 * var(--u)) solid #bdcafa; padding-left: calc(24 * var(--u));
-    margin-left: calc(-5 * var(--u)); font-size: calc(23 * var(--u)); font-weight: 900;
-    letter-spacing: calc(-.6 * var(--u)); line-height: 1.1;
-  }
-  .pc-navigation { position: absolute; left: calc(915 * var(--u)); right: calc(65 * var(--u)); display: flex; align-items: stretch; justify-content: space-between; height: 100%; }
-  .pc-navigation > a { position: relative; display: flex; align-items: center; gap: calc(11 * var(--u)); font-size: calc(18 * var(--u)); font-weight: 800; white-space: nowrap; }
-  .pc-navigation img { width: calc(31 * var(--u)); height: calc(31 * var(--u)); object-fit: contain; }
-  .pc-navigation > a[aria-current]::after { content: ""; position: absolute; height: calc(3 * var(--u)); background: white; left: 0; right: 0; bottom: calc(18 * var(--u)); }
   .pc-scene { position: relative; height: calc(751 * var(--u)); background: radial-gradient(ellipse at 48% 61%, #f2edfc 0, #e8dffd 57%, #d2ceff 100%); }
   .pc-hero { position: absolute; inset: 0 0 auto; height: calc(323 * var(--u)); background: linear-gradient(#b5c0ff, #c7c8ff 53%, #d3d2ff); }
   .pc-hero > img { position: absolute; pointer-events: none; }

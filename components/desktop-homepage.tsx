@@ -52,12 +52,6 @@ function Art({ name, className = "", alt = "", width, height }: {
   return <Image src={`/assets/desktop/${name}.png`} width={width} height={height} alt={alt}
     className={className} unoptimized draggable={false} />;
 }
-const menus = [
-  { href: "/", icon: "home", label: "홈" },
-  { href: "/search", icon: "search", label: "검색" },
-  { href: "/library", icon: "book", label: "약 도감" },
-  { href: "/saved", icon: "saved", label: "보관함" },
-];
 const features = [
   { href: "/search", name: "search", title: "의약품 검색", text: "약 이름으로 정보 찾기" },
   { href: "/library", name: "book", title: "약 도감", text: "의약품 정보 모아보기" },
@@ -72,18 +66,6 @@ export function DesktopHomepage() {
     if (query.trim()) router.push(`/search?q=${encodeURIComponent(query.trim())}`);
   }
   return <section className={`pc-home ${styles.root}`} aria-label="약MI. 홈페이지">
-    <header className={styles.header}>
-      <div className={styles.brand}>
-        <Art name="cloud" width={72} height={39} className={styles.brandCloud} />
-        <Link href="/" aria-label="약MI. 홈"><Art name="header-logo" width={128} height={51} /></Link>
-        <span className={styles.signature}>SISIDETAIL.</span>
-      </div>
-      <nav className={styles.navigation} aria-label="주 메뉴">
-        {menus.map(menu => <Link key={menu.href} href={menu.href} aria-current={menu.href === "/" ? "page" : undefined}>
-          <Art name={`nav-${menu.icon}`} width={47} height={42} /><span>{menu.label}</span>
-        </Link>)}
-      </nav>
-    </header>
     <div className={styles.scene}>
       <div className={styles.hero} aria-labelledby="pc-home-title">
         <h1 id="pc-home-title" className="sr-only">약MI. 약에 대한 TMI. 먹기 전에 잠깐.</h1>
